@@ -11,7 +11,7 @@
 </p>
 
 - 🧑‍🎓 I am currently pursuing a **Bachelor of Technology** at [Rungta College of Engineering & Technology, Bhilai](https://www.rungta.ac.in/) under [CSVT University](https://csvtu.ac.in/).
-- 👨‍💻 Currently working as a **Full Stack Software Engineer** @ [Advivify Media Group](https://www.advivify.com) since **February 2023**.
+- 👨‍💻 Currently working as a **Full Stack Software Engineer** @ [Advivify Media Group](https://www.advivify.com) since **March 2026**.
 - 💻 Passionate about coding and problem-solving, actively participating on platforms like [LeetCode](https://leetcode.com/neerajnishad/), [GeeksForGeeks](https://auth.geeksforgeeks.org/user/neerajnishad/?utm_source=geeksforgeeks&utm_medium=my_profile&utm_campaign=auth_user), and [HackerRank](https://www.hackerrank.com/neerajnishad5).
 - 🧰 My primary tech stack includes **NextJS**, **ReactJS**, **ExpressJS**, **NodeJS**, **Appwrite**, and **MongoDB**.
 - 📧 Feel free to contact me at **neerajnishad57@gmail.com**.
